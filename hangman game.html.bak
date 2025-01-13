@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+        <script src="script.js"></script>
+        <title>Hangman game</title>
+    </head>
+    <body>
+        <div id="t">Hangman game</div> 
+        <select id="groupe" >
+            <option value="1" selected>Random words</option>
+            <option value="2">Movies</option>
+            <option value="3">Countries</option>
+            <option value="4">Fruits and vegetables</option>
+        </select>
+        <button id="rulesB">Rules</button>
+        <div id="rules">
+            <ul>
+                <li><u><b>Objective:</u></b> Guess the missing word or phrase.</li>
+                <br>
+                <li><b><u>Setup:</u></b> Blank spaces represent missing letters.</li>
+                <br>
+                <li><b><u>Guessing:</u></b> Use the keyboard to guess a letter, starting with vowels.</li>
+                <br>
+                <li><b><u>Correct Guess:</u></b> Reveals all instances of the guessed letter.</li>
+                <br>
+                <li><b><u>Progress:</u></b> Use revealed letters to deduce the answer.</li>
+                <br>
+                <li><b><u>Caution:</u></b> Incorrect guesses result in losing a life.</li>
+                <br>
+                <li><b><u>Challenge:</u></b> The hangman figure appears with each wrong guess.</li>
+                <br>
+                <li><b><u>Winning:</u></b> Solve the puzzle before the hangman is fully revealed.</li>
+            </ul>
+        </div>
+        <div class="container">
+            <div class="hang">
+                <hr id="hl">
+                <hr id="svl">
+                <hr id="lvl">
+                <hr id="ll">
+                <hr id="rl">
+            </div>
+            <div class="man">
+                <div id="head"></div>
+                <div id="body"></div>
+                <div id="larm"></div>
+                <div id="rarm"></div>
+                <div id="lleg"></div>
+                <div id="rleg"></div>
+            </div>
+            <div class="keyboard">
+                <div id="a">A</div>
+                <div id="a">B</div>
+                <div id="a">C</div>
+                <div id="a">D</div>
+                <div id="a">E</div>
+                <div id="a">F</div>
+                <div id="a">G</div>
+                <div id="a">H</div>
+                <div id="a">I</div>
+                <div id="a">J</div>
+                <div id="a">K</div>
+                <div id="a">L</div>
+                <div id="a">M</div>
+                <div id="a">N</div>
+                <div id="a">O</div>
+                <div id="a">P</div>
+                <div id="a">Q</div>
+                <div id="a">R</div>
+                <div id="a">S</div>
+                <div id="a">T</div>
+                <div id="a">U</div>
+                <div id="a">V</div>
+                <div id="a">W</div>
+                <div id="a">X</div>
+                <div id="a">Y</div>
+                <div id="a">Z</div>
+            </div>
+            <div class="word">
+
+            </div>
+        </div>
+    </body>
+    <footer>
+        <address>
+            Aminetou Tekrour
+        </address>
+    </footer>
+
+</html>
