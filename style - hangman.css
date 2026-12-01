@@ -248,12 +248,12 @@ select option {
     margin-top: 25px;
 }
 
-address{
+#address{
+    margin-top: 20px;
     justify-content: center;
     display: flex;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     font-size: smaller;
-    font-weight: lighter;
-    margin-top: 10px;
     
   }
 
@@ -348,5 +348,19 @@ address{
     .hang{
         margin-top: -265px;
     }
+    .keyboard{
+        margin-left: 200px;
+        margin-right: 50px;
+    }
+
   }
 
+@media screen and (max-width: 720px) {
+
+
+}
+
+@media screen and (max-width: 480px) {
+    
+
+}

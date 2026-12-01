@@ -124,7 +124,7 @@ function lives(isThere){
             document.getElementById("lleg").style.visibility = "visible";
             break;
         default:
-        // Block of code to be executed if no case matches
+       
     }
     result(life);
     console.log(life);
@@ -152,10 +152,10 @@ function isDone(){
 function result(life){
     done = isDone();
     if(life === 0 && !done){
-        document.getElementById("popup").innerHTML = "<p id='verdict'>YOU LOST! &#128542; <span id='smalletext'>&nbsp The answer is : " + question.charAt(0).toUpperCase() + question.slice(1).toLowerCase() + "</span></p>" + "<img src='not_judging.gif' alt='No judging' id='GJ'>" + "<button id='ok' onclick='reset()'> NOOOO! </button> <button id='ok' onclick='reset()'> K. </button>";
+        document.getElementById("popup").innerHTML = "<p id='verdict'>YOU LOST! &#128542; <span id='smalletext'>&nbsp The answer is : " + question.charAt(0).toUpperCase() + question.slice(1).toLowerCase() + "</span></p>" + "<img src='assets/not_judging.gif' alt='No judging' id='GJ'>" + "<button id='ok' onclick='reset()'> NOOOO! </button> <button id='ok' onclick='reset()'> K. </button>";
         document.getElementById("popup").style.visibility = 'visible';
     }else if(life > 0 && done){
-        document.getElementById("popup").innerHTML = "<p id='verdict'>&#x1F389; YOU WON! &#x1F389; </p>" + "<img src='leo-celebrate-gif.webp' alt='good job!' id='GJ'>"  + "<button id='ok' onclick='reset()'> Yaaaay!!! </button> <button id='ok' onclick='reset()'> K. </button>"; 
+        document.getElementById("popup").innerHTML = "<p id='verdict'>&#x1F389; YOU WON! &#x1F389; </p>" + "<img src='assets/leo-celebrate-gif.webp' alt='good job!' id='GJ'>"  + "<button id='ok' onclick='reset()'> Yaaaay!!! </button> <button id='ok' onclick='reset()'> K. </button>"; 
         document.getElementById("popup").style.visibility = 'visible';
 
     }
